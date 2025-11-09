@@ -2,6 +2,10 @@
 
 A Model Context Protocol server that connects to Google Cloud services to provide context and tools for interacting with your Google Cloud resources.
 
+<a href="https://glama.ai/mcp/servers/@RadiumGu/gcp-billing-and-monitoring-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@RadiumGu/gcp-billing-and-monitoring-mcp/badge" alt="GCP Billing and Monitoring Server MCP server" />
+</a>
+
 ## Services
 
 Supported Google Cloud services:
